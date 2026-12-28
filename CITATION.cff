@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Code and data for: How precisely must a snooker break be struck?"
+type: dataset
+abstract: >-
+  Simulator of a snooker and pool break with spinning balls and compliant
+  contacts, the data behind the six figures of the paper, and its exact
+  strokes in hexadecimal, with scripts that redraw the figures and replay
+  the strokes.
+authors:
+  - family-names: Kantor
+    given-names: Avner
+    orcid: "https://orcid.org/0009-0006-6125-2131"
+    affiliation: "The Federmann Center for the Study of Rationality, The Hebrew University of Jerusalem; Israel Central Bureau of Statistics"
+license: MIT
+keywords: [billiards, snooker, transient chaos, sensitivity to initial conditions, rare events, subset simulation]
+version: v1.0
+repository-code: "https://github.com/avnerkantor/snooker-break-code"
+date-released: 2026-12-28

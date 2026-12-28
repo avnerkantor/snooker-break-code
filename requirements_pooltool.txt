@@ -1,0 +1,5 @@
+# separate environment, only for pt_run.py (create it as .venv_pt)
+pooltool-billiards==1.0.1
+numpy==2.5.5
+scipy==1.18.1
+numba==0.68.1
