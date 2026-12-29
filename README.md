@@ -2,7 +2,7 @@
 
 The simulator, the data behind the six figures, and the exact strokes of the paper:
 
-> A. Kantor, "How precisely must a snooker break be struck?" (manuscript, 2026).
+> A. Kantor, "How precisely must a snooker break be struck?" arXiv:2612.45297 (2026). https://arxiv.org/abs/2612.45297
 
 Version 1.0. To cite this repository, see `CITATION.cff`.
 
